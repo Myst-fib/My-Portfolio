@@ -3,17 +3,17 @@ import './Works.css';
 
 const WORKS = [
   {
-    id: 'prolink',
+    id: 'launchup-enhanced',
     index: '01',
     role: 'Frontend Developer',
-    title: 'ProLink',
-    tagline: 'Connect. Consult. Validate.',
+    title: 'LaunchUp Enhanced',
+    tagline: 'Know your startup\'s real readiness.',
     description:
-      'A web-based consultation and validation platform that bridges students and workers with professionals — enabling expert feedback, advice, and validation on academic or work-related outputs.',
-    tags: ['React', 'UI/UX', 'Consultation', 'Web App'],
+      'An AI-powered startup readiness evaluation system that reduces hallucinations with a retrieval-augmented generation pipeline, corrects leniency bias in scoring, and accepts handwritten and photographed documents through OCR intake.',
+    tags: ['AI', 'RAG', 'OCR', 'Web App'],
     icon: <FiLayers aria-hidden="true" />,
-    codeUrl: 'https://github.com/RodCanete/CSIT327-G2-ProLink.git',
-    liveUrl: 'https://prolink-vysv.onrender.com/',
+    codeUrl: 'https://github.com/johannn07/launchup.git', 
+    liveUrl: 'https://launchup-enhanced.vercel.app',
   },
   {
     id: 'logpoint',
