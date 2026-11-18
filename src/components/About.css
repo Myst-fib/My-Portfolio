@@ -176,6 +176,12 @@
   display: block;
 }
 
+.about__skill-icon svg {
+  width: 30px;
+  height: 30px;
+  color: var(--sage);
+}
+
 .about__skill-label {
   font-family: var(--font-mono);
   font-size: 0.68rem;

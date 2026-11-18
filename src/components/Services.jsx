@@ -1,16 +1,16 @@
-import { FiPenTool, FiCode, FiMonitor } from 'react-icons/fi';
+import { FiCheckSquare, FiCode, FiMonitor } from 'react-icons/fi';
 import './Services.css';
 
 const SERVICES = [
   {
-    id: 'uiux',
+    id: 'qa',
     index: '01',
-    icon: <FiPenTool aria-hidden="true" />,
-    title: 'UI/UX Design',
-    summary: 'Interfaces that make sense.',
+    icon: <FiCheckSquare aria-hidden="true" />,
+    title: 'Manual QA Testing',
+    summary: 'Software that holds up under real use.',
     description:
-      'I design clean, user-centered interfaces using Figma — from wireframes and user flows to polished high-fidelity mockups. Every layout decision is grounded in usability, not just aesthetics.',
-    deliverables: ['Wireframes', 'Hi-fi Mockups', 'User Flows', 'Figma Prototypes'],
+      'I turn requirements into test plans and test cases, run them, and report defects with clear steps, expected and actual results, and screenshots. Every finding links back to a requirement.',
+    deliverables: ['Test Planning', 'Test Case Design', 'Bug Reporting', 'Requirements Traceability'],
   },
   {
     id: 'frontend',
@@ -29,8 +29,8 @@ const SERVICES = [
     title: 'Responsive Web Design',
     summary: 'Works on every screen size.',
     description:
-      'I ensure every project looks and functions well across devices — mobile, tablet, and desktop. Fluid layouts, proper breakpoints, and tested across screen sizes are standard in every build.',
-    deliverables: ['Mobile-first Layout', 'Cross-device Testing', 'Fluid Grids', 'Breakpoint Design'],
+      'I make sure every project looks and works well across devices — mobile, tablet, and desktop. Fluid layouts and proper breakpoints are standard in every build.',
+    deliverables: ['Mobile-first Layout', 'Fluid Grids', 'Breakpoint Design', 'Consistent Spacing'],
   },
 ];
 

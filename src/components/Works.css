@@ -92,10 +92,10 @@
   color: var(--text-secondary);
 }
 
-/* ── Grid — 2 equal columns ────────────────────────────── */
+/* ── Grid — 3 equal columns ────────────────────────────── */
 .works__grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
   animation: fadeUp 0.7s ease 0.1s both;
 }
@@ -295,6 +295,16 @@
 }
 
 /* ── Responsive ────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .works__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .works__card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
 @media (max-width: 768px) {
   .works {
     padding: 80px 0 72px;

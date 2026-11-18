@@ -1,10 +1,24 @@
-import { FiExternalLink, FiGithub, FiLayers, FiDatabase } from 'react-icons/fi';
+import { FiExternalLink, FiGithub, FiLayers, FiDatabase, FiCheckSquare } from 'react-icons/fi';
 import './Works.css';
 
 const WORKS = [
   {
-    id: 'launchup-enhanced',
+    id: 'logpoint-qa',
     index: '01',
+    role: 'QA Tester',
+    title: 'LogPoint QA Portfolio',
+    tagline: 'Software that holds up under real use.',
+    description:
+      'A manual testing portfolio for a visitor log system: a test plan, 68 test cases, a traceability matrix that links requirements to tests, and 6 bug reports with steps, expected vs. actual results, and screenshots.',
+    tags: ['Manual Testing', 'Test Cases', 'Bug Reports', 'Traceability'],
+    icon: <FiCheckSquare aria-hidden="true" />,
+    codeUrl: 'https://github.com/Myst-fib/logpoint-qa-portfolio',
+    liveUrl: 'https://github.com/Myst-fib/logpoint-qa-portfolio/tree/main/7-test-summary',
+    liveLabel: 'Report',
+  },
+  {
+    id: 'launchup-enhanced',
+    index: '02',
     role: 'Frontend Developer',
     title: 'LaunchUp Enhanced',
     tagline: 'Know your startup\'s real readiness.',
@@ -17,13 +31,13 @@ const WORKS = [
   },
   {
     id: 'logpoint',
-    index: '02',
+    index: '03',
     role: 'Full Stack Developer',
     title: 'LogPoint',
     tagline: 'Smarter visitor management.',
     description:
-      'A digital logbook application that replaces paper-based visitor logs with a secure, searchable, and organized system — eliminating errors, data loss, and manual overhead.',
-    tags: ['Full Stack', 'Node.js', 'Database', 'Dashboard'],
+      'A digital logbook application that replaces paper-based visitor logs with a secure, searchable, and organized system — eliminating errors, data loss, and manual overhead. Also tested end to end, with 68 test cases and 6 bugs reported.',
+    tags: ['Full Stack', 'Spring Boot', 'MySQL', 'Dashboard'],
     icon: <FiDatabase aria-hidden="true" />,
     codeUrl: 'https://github.com/Myst-fib/IT342-Cantero-LogPoint.git',
     liveUrl: 'https://logpoint-frontend.onrender.com/',
@@ -41,10 +55,10 @@ function Works() {
         <div className="works__header">
           <span className="works__eyebrow">Selected Works</span>
           <h2 className="works__title">
-            Things I've <span className="works__anim">built</span>.
+            Things I've <span className="works__anim">built</span> and tested.
           </h2>
           <p className="works__subtitle">
-            A pair of projects where design met engineering — each one solving a real problem.
+            Products I've built, and the testing work that shows they hold up.
           </p>
         </div>
 
@@ -98,10 +112,10 @@ function Works() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="works__btn works__btn--primary"
-                  aria-label={`View ${work.title} live demo`}
+                  aria-label={`${work.liveLabel || 'View'} ${work.title}`}
                 >
                   <FiExternalLink />
-                  <span>View</span>
+                  <span>{work.liveLabel || 'View'}</span>
                 </a>
               </div>
 

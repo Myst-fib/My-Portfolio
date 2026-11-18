@@ -1,4 +1,4 @@
-import { FiMapPin, FiBook, FiBriefcase, FiGlobe } from 'react-icons/fi';
+import { FiMapPin, FiBook, FiBriefcase, FiGlobe, FiCheckSquare, FiGrid, FiFileText } from 'react-icons/fi';
 import './About.css';
 
 const SKILLS = [
@@ -26,6 +26,21 @@ const SKILLS = [
     label: 'Tailwind',
     img: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg',
   },
+  { label: 'Testmo', icon: <FiCheckSquare aria-hidden="true" /> },
+  { label: 'Excel', icon: <FiGrid aria-hidden="true" /> },
+  { label: 'Word', icon: <FiFileText aria-hidden="true" /> },
+  {
+    label: 'Git',
+    img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg',
+  },
+  {
+    label: 'GitHub',
+    img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg',
+  },
+  {
+    label: 'Vercel',
+    img: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg',
+  },
 ];
 
 
@@ -46,8 +61,8 @@ const INFO_CARDS = [
   {
     icon: <FiBriefcase aria-hidden="true" />,
     label: 'Status',
-    value: 'Frontend Developer · Freelance',
-    sub: 'Available for new projects',
+    value: 'QA Tester · Frontend Developer',
+    sub: 'Open to internships',
   },
   {
     icon: <FiGlobe aria-hidden="true" />,
@@ -71,16 +86,15 @@ function About() {
           <div className="about__header">
             <span className="about__eyebrow">About me</span>
             <h2 className="about__title">
-              <span className="about__anim">Developer</span> by skill,<br />
-              designer by <span className="about__anim">heart</span>.
+              <span className="about__anim">Tester</span> by habit,<br />
+              developer by <span className="about__anim">skill</span>.
             </h2>
             <p className="about__bio">
-              A 4th Year BS Information Technology student, a frontend developer and UI/UX designer focused on
-              building clean, functional interfaces. I combine code and design
-              thinking to ship products that are both beautiful and reliable.
+              A 4th Year BS Information Technology student who tests software and builds it. I write test
+              plans and test cases, report bugs with clear evidence, and trace every result back to a
+              requirement. As a React developer, I also know how features are built, and where they tend to break.
               <br /><br />
-              I thrive at the intersection of design and development — where wireframes become real components and
-              good ideas ship. Currently looking to collaborate on projects that challenge both sides of my skillset.
+              Currently looking for QA and frontend internship opportunities where I can keep growing on both sides.
             </p>
           </div>
 
@@ -119,7 +133,11 @@ function About() {
               {SKILLS.map((skill) => (
                 <div className="about__skill" key={skill.label}>
                   <div className="about__skill-icon">
-                    <img src={skill.img} alt={skill.label} loading="lazy" />
+                    {skill.icon ? (
+                      skill.icon
+                    ) : (
+                      <img src={skill.img} alt={skill.label} loading="lazy" />
+                    )}
                   </div>
                   <span className="about__skill-label">{skill.label}</span>
                 </div>

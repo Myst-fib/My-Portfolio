@@ -1,11 +1,10 @@
-import { FiGithub, FiLinkedin, FiFacebook, FiMail, FiArrowUp } from 'react-icons/fi';
+import { FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import './Footer.css';
 
 const SOCIALS = [
   { id: 'github',   icon: <FiGithub aria-hidden="true" />,   href: 'https://github.com/Myst-fib',           label: 'GitHub' },
-  { id: 'linkedin', icon: <FiLinkedin aria-hidden="true" />, href: 'https://linkedin.com/in/',              label: 'LinkedIn' },
-  { id: 'facebook', icon: <FiFacebook aria-hidden="true" />, href: 'https://facebook.com/',                 label: 'Facebook' },
-  { id: 'email',    icon: <FiMail aria-hidden="true" />,     href: 'mailto:your@email.com',                 label: 'Email' },
+  { id: 'linkedin', icon: <FiLinkedin aria-hidden="true" />, href: 'https://www.linkedin.com/in/patrick-cantero/', label: 'LinkedIn' },
+  { id: 'email',    icon: <FiMail aria-hidden="true" />,     href: 'mailto:patrickcantero26@gmail.com',     label: 'Email' },
 ];
 
 function Footer() {
@@ -41,7 +40,7 @@ function Footer() {
 
           {/* One-liner */}
           <p className="footer__tagline">
-            Building thoughtful digital experiences — one component at a time.
+            Testing carefully, building thoughtfully — one feature at a time.
           </p>
         </div>
 
@@ -63,6 +62,11 @@ function Footer() {
               <li>
                 <a href="https://logpoint-frontend.onrender.com/" target="_blank" rel="noopener noreferrer" className="footer__nav-link">
                   LogPoint
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/Myst-fib/logpoint-qa-portfolio" target="_blank" rel="noopener noreferrer" className="footer__nav-link">
+                  LogPoint QA Portfolio
                 </a>
               </li>
             </ul>

@@ -1,4 +1,4 @@
-import { FiMail, FiGithub, FiLinkedin, FiFacebook, FiArrowRight } from 'react-icons/fi';
+import { FiMail, FiGithub, FiLinkedin, FiArrowRight } from 'react-icons/fi';
 import './Contact.css';
 
 const SOCIALS = [
@@ -37,7 +37,7 @@ function Contact() {
           </h2>
 
           <p className="contact__body">
-            Have a project in mind, a role to fill, or just want to talk shop?
+            Looking for a QA tester or a frontend developer for an internship or a project?
             My inbox is always open — reach out and I'll get back to you soon.
           </p>
 

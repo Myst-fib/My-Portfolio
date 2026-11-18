@@ -8,9 +8,9 @@ import './Hero.css';
 // import profileImg from './assets/profile.jpg';
 
 const STATS = [
+  { value: '68', label: 'Test cases written' },
+  { value: '6', label: 'Bugs reported' },
   { value: '2+', label: 'Projects shipped' },
-  { value: 'End-to-End', label: 'Delivery' },
-  { value: '2+ yrs', label: 'Designing' },
 ];
 
 // CDN logo images from devicons (official, high-quality PNGs)
@@ -42,7 +42,7 @@ function Hero() {
         <div className="hero__left">
           <div className="hero__tag">
             <span className="hero__tag-dot" aria-hidden="true"></span>
-            Available for internship and freelance work
+            Open to QA and frontend internships
           </div>
 
           <p className="hero__greeting">
@@ -50,14 +50,14 @@ function Hero() {
           </p>
 
           <h1 className="hero__title">
-            Frontend Dev
-            <br />& UI/UX Designer
+            QA Tester
+            <br />& Frontend Dev
           </h1>
 
           <p className="hero__lede">
-            I bridge design and engineering — building interfaces that look
-            intentional, perform reliably, and are built to last. When something
-            breaks, I fix it.
+            I test software the way users break it, and build interfaces that
+            hold up. I write test plans, find and report bugs, and ship clean
+            React front ends.
           </p>
 
           <div className="hero__actions">
